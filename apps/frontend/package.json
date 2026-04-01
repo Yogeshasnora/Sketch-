@@ -1,0 +1,39 @@
+{
+  "name": "sketch-app-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Yogesh Asnora",
+  "description": "A real-time collaborative sketching application built with Next.js, WebSockets, and canvas rendering",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@repo/types": "workspace:*",
+    "@repo/ui": "workspace:*",
+    "axios": "^1.10.0",
+    "clsx": "^2.1.1",
+    "cuid": "^3.0.0",
+    "lucide-react": "^0.525.0",
+    "next": "15.4.8",
+    "next-themes": "^0.4.6",
+    "perfect-freehand": "^1.2.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-icons": "^5.5.0",
+    "roughjs": "^4.6.6",
+    "sonner": "^2.0.7",
+    "tailwind-merge": "^3.3.1",
+    "zustand": "^5.0.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
