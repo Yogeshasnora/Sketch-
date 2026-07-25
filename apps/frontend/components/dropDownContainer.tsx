@@ -115,7 +115,7 @@ export default function DropDownContainer() {
       ></div>
       <Button
         onClickhandler={() =>
-          window.location.assign("https://github.com/ankitpwr/Sketch.git")
+          window.location.assign("https://github.com/Yogeshasnora")
         }
         varient={"sidebar"}
         size={"md"}
@@ -125,7 +125,7 @@ export default function DropDownContainer() {
         <h1 className="text-sm text-gray-900 dark:text-[#dadadf]  ">GitHub</h1>
       </Button>
       <Button
-        onClickhandler={() => window.location.assign("https://x.com/ankit_pam")}
+        onClickhandler={() => window.location.assign("https://x.com/Yogeshasnora01")}
         varient={"sidebar"}
         size={"md"}
         isActive={false}
@@ -139,7 +139,7 @@ export default function DropDownContainer() {
       <Button
         onClickhandler={() =>
           window.location.assign(
-            "https://www.linkedin.com/in/ankit-panwar-30a997342/"
+"https://www.linkedin.com/in/yogesh03/"
           )
         }
         varient={"sidebar"}

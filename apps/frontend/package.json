@@ -1,9 +1,7 @@
 {
-  "name": "sketch-app-frontend",
-  "version": "1.0.0",
+  "name": "frontend",
+  "version": "0.1.0",
   "private": true,
-  "author": "Yogesh Asnora",
-  "description": "A real-time collaborative sketching application built with Next.js, WebSockets, and canvas rendering",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
